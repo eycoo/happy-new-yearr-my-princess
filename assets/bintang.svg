@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 54">
+  <defs>
+    <linearGradient id="foil" x2=".55" y2="1">
+      <stop stop-color="#bf8b39"/><stop offset=".26" stop-color="#f8d77e"/>
+      <stop offset=".52" stop-color="#e4b660"/><stop offset=".58" stop-color="#f7d996"/>
+      <stop offset="1" stop-color="#b37d26"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#foil)" d="M20 0C22 20 24 24 40 27 24 30 22 34 20 54 18 34 16 30 0 27 16 24 18 20 20 0Z"/>
+</svg>
